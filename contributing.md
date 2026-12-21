@@ -197,6 +197,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Umamusume: Pretty Derby · Updated 2026-12-19 · Shared under the MIT License*
+*Umamusume: Pretty Derby · Updated 2026-12-21 · Shared under the MIT License*
 
-<!-- rev 2026-12-19 -->
+<!-- rev 2026-12-21 -->
